@@ -35,11 +35,23 @@ RadiaSense processes raw MRI scans into interpretable clinical screening outputs
 ---
 
 ## 📁 Repository Structure
-```text
-RadiaSense-Diagnostic-Imaging/
-├── app.py                        # Interactive Streamlit web dashboard with Grad-CAM
-├── mainTrain.py                  # CNN training & evaluation pipeline
-├── brain_tumor_classifier.h5     # Trained Keras CNN model weights (97.33% Val Acc)
-├── pred/                         # Sample test MRI scans for instant demoing
-├── requirements.txt              # Lightweight CPU-optimized dependencies
-└── README.md                     # Project documentation
+- `app.py` — Interactive Streamlit web dashboard with real-time Grad-CAM visualization
+- `mainTrain.py` — Custom CNN training and validation pipeline
+- `brain_tumor_classifier.h5` — Saved Keras CNN model weights (`97.33%` validation accuracy)
+- `pred/` — Sample test Brain MRI scans for instant demoing
+- `requirements.txt` — Lightweight CPU-optimized dependencies (`tensorflow-cpu`, `opencv-python-headless`)
+- `README.md` — Project documentation and benchmark summary
+
+---
+
+## ⚙️ Run Locally
+
+    git clone https://github.com/Jeffrin-I/RadiaSense-Diagnostic-Imaging.git
+    cd RadiaSense-Diagnostic-Imaging
+    pip install -r requirements.txt
+    streamlit run app.py
+
+---
+
+## ⚕️ Medical Disclaimer
+*RadiaSense is an educational AI portfolio project developed for research and demonstration purposes only. It is not a certified medical device and must not be used for clinical diagnosis or patient treatment decisions.*
